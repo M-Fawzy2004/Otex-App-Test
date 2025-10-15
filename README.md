@@ -1,16 +1,40 @@
-# flutter_task
+# Product Showcase App
 
-A new Flutter project.
+A modern **Flutter UI test project** built to demonstrate elegant product browsing, filtering, and plan selection screens.  
+This project focuses on **UI/UX design**, smooth layouts, and clean structure for a shopping experience.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- **Filtering Screen** — Choose product type, price range, location, and more.
+- **Plan Selection Screen** — Compare and select the plan that fits your needs.
+- **Offers Screen** — Explore categories like clothes, accessories, and electronics.
+- Clean, modern, and responsive design.
+- Designed with scalability in mind for future Flutter implementation.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🧰 Technologies Used
+
+- **Figma** – UI/UX Design
+- **Flutter (planned)** – Implementation Framework
+- **Dart** – Programming Language
+- **Material Design** – Design System
+
+---
+
+## Screenshots
+
+<div align="center">
+
+| <img src="screenshots/S1.png" width="230"/> | <img src="screenshots/S2.png" width="230"/> | <img src="screenshots/S3.png" width="230"/> |
+| <img src="screenshots/S4.png" width="230"/> | <img src="screenshots/S5.png" width="230"/> | <img src="screenshots/S6.png" width="230"/> |
+
+</div>
+
+## Author
+
+**Mohamed Fawzy**  
+Flutter Developer
+[GitHub Profile](https://github.com/M-Fawzy2004) • [LinkedIn](https://www.linkedin.com/in/mohamed-fawzy-02388729b/)
